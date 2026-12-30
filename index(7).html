@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>REAL MEBLI — Виробництво корпусних меблів у Рівному</title>
+<meta name="description" content="Кухні, шафи-купе, гардеробні та корпусні меблі на замовлення у Рівному. Вул. Володимира Стельмаха, 32г.">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&family=Manrope:wght@400;600;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.383.0/dist/umd/lucide.min.js"></script>
+<style>
+html{scroll-behavior:smooth}
+body{font-family:'Plus Jakarta Sans',Manrope,sans-serif;background:#F8F5EE;color:#1B3B2B;overflow-x:clip}
+.mono{font-family:'JetBrains Mono',monospace}
+section[id]{scroll-margin-top:72px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;border-radius:999px;padding:.75rem 1.35rem;font-weight:800;font-size:.9rem;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+:focus-visible{outline:3px solid #D97736;outline-offset:3px}
+.viber{background:#6D4AE0;color:#fff}.dark{background:#1B3B2B;color:#fff}.line{border:1.5px solid #1B3B2B}
+.card{background:#fff;border:1px solid #E2DDD2;border-radius:1.5rem;padding:1.75rem;box-shadow:0 18px 40px -22px var(--c,#D97736)}
+.step{border:1px solid #ffffff1f;border-radius:1rem;padding:.75rem 1rem;opacity:.45;transition:.35s}
+.step.on{opacity:1;border-color:#E8A87C;background:#ffffff12;box-shadow:0 0 30px -10px #E8A87C}
+#story{height:320vh}
+#stage{position:sticky;top:0;height:100vh;height:100svh}
+#wardrobe{max-height:68vh}
+@media(max-width:1023px){#wardrobe{max-height:38svh}.step p{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.step{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="sticky top-0 z-50 bg-[#F8F5EE]/90 backdrop-blur border-b border-[#E2DDD2]">
+ <div class="max-w-7xl mx-auto px-4 h-[72px] flex items-center justify-between gap-3">
+  <a href="#top" class="font-extrabold tracking-tight whitespace-nowrap">REAL MEBLI <span class="text-[#D97736]">• РІВНЕ</span></a>
+  <nav class="hidden lg:flex gap-7 text-sm font-semibold"><a href="#catalog">Каталог</a><a href="#story">Проєктування</a><a href="#why">Переваги</a><a href="#contacts">Контакти</a></nav>
+  <div class="flex gap-2">
+   <a class="btn viber !px-4 !py-2" href="viber://chat?number=%2B380977048475">Viber ↗</a>
+   <a class="btn dark !px-4 !py-2" href="tel:+380977048475" aria-label="Зателефонувати"><i data-lucide="phone" class="w-4 h-4"></i><span class="hidden sm:inline">Зателефонувати</span></a>
+  </div>
+ </div>
+</header>
+
+<main id="top">
+<section class="relative overflow-hidden">
+ <div class="absolute -top-24 -right-24 w-[30rem] h-[30rem] rounded-full bg-[#E8A87C]/50 blur-3xl"></div>
+ <div class="absolute -bottom-32 -left-24 w-[28rem] h-[28rem] rounded-full bg-[#9DB59A]/50 blur-3xl"></div>
+ <div class="relative max-w-7xl mx-auto px-4 py-20 lg:py-32">
+  <div class="inline-flex items-center gap-2 rounded-full bg-[#1B3B2B] text-[#F8F5EE] px-4 py-2 text-xs sm:text-sm font-semibold"><i data-lucide="map-pin" class="w-4 h-4 text-[#E8A87C] shrink-0"></i>Власне виробництво • вул. Володимира Стельмаха, 32г, Рівне</div>
+  <h1 class="mt-7 max-w-4xl text-4xl sm:text-6xl lg:text-7xl font-extrabold leading-[1.06] tracking-tight">Меблі, які ідеально стають у ваш інтер'єр.</h1>
+  <p class="mt-6 max-w-2xl text-lg leading-relaxed text-[#3f5a4b]">Виготовляємо кухні, шафи-купе, гардеробні та корпусні меблі на замовлення у Рівному. Надішліть розміри або фото кімнати у Viber — зробимо прорахунок вартості.</p>
+  <div class="mt-9 flex flex-wrap gap-3">
+   <a class="btn viber" href="viber://chat?number=%2B380977048475">Написати у Viber ↗</a>
+   <a class="btn bg-[#D97736] text-[#1B3B2B]" href="https://www.instagram.com/real_mebli/" target="_blank" rel="noopener"><i data-lucide="instagram" class="w-4 h-4"></i>Дивитись Instagram</a>
+   <a class="btn line" href="tel:+380977048475">Зателефонувати</a>
+  </div>
+ </div>
+</section>
+
+<section id="catalog" class="max-w-7xl mx-auto px-4 py-20">
+ <h2 class="text-3xl sm:text-5xl font-extrabold mb-10">Що ми виготовляємо</h2>
+ <div id="cards" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+</section>
+
+<section id="story" class="bg-[#1B3B2B] text-[#F8F5EE]">
+ <div id="stage" class="max-w-7xl mx-auto px-4 pt-[80px] pb-3 grid lg:grid-cols-[1.6fr_1fr] gap-3 lg:gap-10 content-center items-center">
+  <div class="min-w-0">
+   <h2 class="text-xl sm:text-3xl font-extrabold">Продумано до міліметра: від заміру до монтажу</h2>
+   <svg id="wardrobe" viewBox="0 0 800 520" class="w-full my-2" role="img" aria-label="Схема шафи-купе з розсувними дверима, розміри 2800 на 2650 мм">
+    <defs>
+     <pattern id="oak" width="90" height="12" patternUnits="userSpaceOnUse"><rect width="90" height="12" fill="#B9854F"/><path d="M0 3Q25 0 45 4T90 3M0 9Q30 12 60 8T90 9" stroke="#8C5E33" fill="none"/></pattern>
+     <pattern id="veneer" width="18" height="400" patternUnits="userSpaceOnUse"><rect width="18" height="400" fill="#6F7F4E"/><path d="M4 0V400M11 0Q15 200 11 400" stroke="#56653A" fill="none"/></pattern>
+     <linearGradient id="mirror" x2="1" y2="1"><stop stop-color="#9FBDB8"/><stop offset=".45" stop-color="#E9F4F1"/><stop offset=".55" stop-color="#A9C6C0"/><stop offset="1" stop-color="#6F928C"/></linearGradient>
+     <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#FFC66B" stop-opacity=".75"/><stop offset="1" stop-color="#FFC66B" stop-opacity="0"/></linearGradient>
+    </defs>
+    <rect x="170" y="65" width="460" height="405" fill="#10251B" stroke="url(#oak)" stroke-width="12"/>
+    <g id="led"><path d="M177 74h141v70H177zM326 74h150v90H326zM484 74h139v70H484zM177 163h141v60H177zM484 193h139v60H484z" fill="url(#glow)"/><path d="M180 75H318M328 75H475M486 75H620M180 163H318M180 253H318M486 193H620M486 293H620" stroke="#FFD98F" stroke-width="4" style="filter:drop-shadow(0 0 6px #FFB347)"/></g>
+    <g fill="url(#oak)"><path d="M317 70h8v395h-8zM477 70h8v395h-8zM175 150h145v10H175zM175 240h145v10H175zM485 180h140v10H485zM485 280h140v10H485zM485 370h140v10H485zM325 390h152v10H325z"/></g>
+    <!-- складені речі -->
+    <g><path fill="#E8A87C" d="M195 133h55v17h-55zM500 163h50v17h-50z"/><path fill="#F1E9DA" d="M199 116h47v17h-47zM262 223h45v17h-45zM560 265h50v15h-50z"/><path fill="#8FA98C" d="M260 130h45v20h-45zM190 220h60v20h-60zM505 250h45v30h-45z"/></g>
+    <!-- штанга з вішаками -->
+    <path d="M325 105H477" stroke="#D9DDD9" stroke-width="5"/>
+    <g stroke="#D9DDD9" stroke-width="2" fill="none"><path d="M350 105v15l-18 16h36l-18-16M390 105v15l-18 16h36l-18-16M432 105v15l-18 16h36l-18-16"/></g>
+    <path fill="#D97736" d="M332 136h36l6 170h-48z"/><path fill="#F1E9DA" d="M372 136h36l4 130h-44z"/><path fill="#8FA98C" d="M414 136h36l8 200h-52z"/>
+    <!-- шухляди -->
+    <g fill="url(#oak)" stroke="#5E3D20" stroke-width="2"><path d="M178 262h136v64H178zM178 330h136v64H178zM178 398h136v64H178z"/></g>
+    <path d="M222 294h48M222 362h48M222 430h48" stroke="#F1E9DA" stroke-width="5" stroke-linecap="round"/>
+    <!-- взуття -->
+    <g fill="#E8A87C"><path id="shoe" d="M495 368v-18h16l8 8 17 4v6z"/><use href="#shoe" x="65"/><use href="#shoe" y="45"/><use href="#shoe" x="65" y="45"/><use href="#shoe" y="92"/><use href="#shoe" x="65" y="92"/><use href="#shoe" x="-160" y="70"/><use href="#shoe" x="-100" y="70"/></g>
+    <path d="M485 415h140M325 440h152" stroke="#B9854F" stroke-width="5"/>
+    <!-- двері -->
+    <g id="doorL"><rect x="170" y="65" width="232" height="405" fill="url(#mirror)" stroke="#D9DDD9" stroke-width="5"/><path d="M200 300L330 100M225 350L370 125" stroke="#fff" stroke-width="7" opacity=".55"/><path d="M388 235v70" stroke="#1B3B2B" stroke-width="6"/></g>
+    <g id="doorR"><rect x="398" y="65" width="232" height="405" fill="url(#veneer)" stroke="#D9DDD9" stroke-width="5"/><path d="M413 235v70" stroke="#F1E9DA" stroke-width="6"/></g>
+    <!-- розміри -->
+    <g stroke="#E8A87C" stroke-width="2.5" fill="none"><path class="dim" pathLength="1" d="M170 495H630"/><path class="dim" pathLength="1" d="M662 65V470"/><g class="tip"><path d="M180 489l-10 6 10 6M620 489l10 6-10 6M656 75l6-10 6 10M656 460l6 10 6-10M170 475v30M630 475v30M638 65h34M638 470h34"/></g></g>
+    <g class="tip mono" font-size="18" text-anchor="middle"><rect x="345" y="482" width="110" height="28" rx="14" fill="#E8A87C"/><text x="400" y="502" fill="#1B3B2B">2800 мм</text><g transform="rotate(-90 662 267)"><rect x="607" y="253" width="110" height="28" rx="14" fill="#E8A87C"/><text x="662" y="273" fill="#1B3B2B">2650 мм</text></g></g>
+   </svg>
+   <div class="flex justify-center gap-3"><button id="open" class="btn bg-[#D97736] text-[#1B3B2B] !py-2">Відкрити двері</button><button id="close" class="btn border border-[#E8A87C] !py-2">Закрити двері</button></div>
+  </div>
+  <ol class="grid grid-cols-2 lg:grid-cols-1 gap-2 lg:gap-4">
+   <li class="step"><b class="text-sm lg:text-lg">01. Замір у Рівному</b><p class="text-sm mt-1">Знімаємо точні розміри ніші та враховуємо особливості стін.</p></li>
+   <li class="step"><b class="text-sm lg:text-lg">02. 3D-візуалізація</b><p class="text-sm mt-1">Узгоджуємо наповнення, матеріали та кольори до виготовлення.</p></li>
+   <li class="step"><b class="text-sm lg:text-lg">03. Виробництво у цеху</b><p class="text-sm mt-1">Виготовляємо деталі за погодженим проєктом.</p></li>
+   <li class="step"><b class="text-sm lg:text-lg">04. Монтаж</b><p class="text-sm mt-1">Встановлюємо меблі та регулюємо двері й фурнітуру.</p></li>
+  </ol>
+ </div>
+</section>
+
+<section id="why" class="max-w-7xl mx-auto px-4 py-20">
+ <h2 class="text-3xl sm:text-5xl font-extrabold mb-10">Чому обирають REAL MEBLI</h2>
+ <div class="grid md:grid-cols-3 gap-6">
+  <div class="card"><i data-lucide="factory" class="w-10 h-10 text-[#D97736]"></i><h3 class="mt-4 text-xl font-extrabold">Власне виробництво</h3><p class="mt-2">Цех у Рівному: обговорюєте деталі напряму з виробником.</p></div>
+  <div class="card" style="--c:#4F7A5E"><i data-lucide="ruler" class="w-10 h-10 text-[#4F7A5E]"></i><h3 class="mt-4 text-xl font-extrabold">Точно за вашими розмірами</h3><p class="mt-2">Ніші, скоси та нестандартні кути стають корисним місцем.</p></div>
+  <div class="card" style="--c:#6D4AE0"><i data-lucide="message-circle" class="w-10 h-10 text-[#6D4AE0]"></i><h3 class="mt-4 text-xl font-extrabold">Зручний старт</h3><p class="mt-2">Надішліть фото чи розміри у Viber, щоб отримати прорахунок.</p></div>
+ </div>
+</section>
+
+<section id="contacts" class="max-w-7xl mx-auto px-4 pb-20">
+ <h2 class="text-3xl sm:text-5xl font-extrabold mb-10">Контакти та локація</h2>
+ <div class="grid lg:grid-cols-2 gap-6">
+  <div class="card">
+   <p class="font-semibold text-lg">вул. Володимира Стельмаха, 32г, м. Рівне, Рівненська область</p>
+   <p class="mt-6 text-2xl font-extrabold"><a href="tel:+380977048475">+38 (097) 704-84-75</a><br><a href="tel:+380637776020">+38 (063) 777-60-20</a></p>
+   <div class="mt-8 flex flex-wrap gap-3"><a class="btn viber" href="viber://chat?number=%2B380977048475">Viber ↗</a><a class="btn bg-[#D97736]" href="https://www.instagram.com/real_mebli/" target="_blank" rel="noopener">@real_mebli</a><a class="btn dark" href="tel:+380977048475">Зателефонувати</a></div>
+  </div>
+  <div class="rounded-3xl overflow-hidden border border-[#E2DDD2] min-h-[360px]"><iframe title="REAL MEBLI на карті" src="https://maps.google.com/maps?q=вул.%20Володимира%20Стельмаха,%2032г,%20Рівне&t=&z=16&ie=UTF8&iwloc=&output=embed" width="100%" height="100%" style="border:0; min-height: 360px;" allowfullscreen="" loading="lazy"></iframe></div>
+ </div>
+</section>
+</main>
+
+<footer class="bg-[#1B3B2B] text-[#F8F5EE] px-4 py-8 flex flex-wrap justify-center gap-6 text-sm"><span>© REAL MEBLI • Рівне</span><button class="underline" onclick="policy.showModal()">Політика конфіденційності</button></footer>
+
+<dialog id="policy" class="max-w-lg w-[92%] rounded-3xl p-7 text-[#1B3B2B] backdrop:bg-black/60">
+ <h2 class="text-2xl font-extrabold">Політика конфіденційності</h2>
+ <p class="mt-4">На сайті немає форм реєстрації чи замовлення. Якщо ви телефонуєте або пишете нам, ми використовуємо ваш номер, повідомлення та фото лише для консультації, прорахунку й виконання замовлення.</p>
+ <p class="mt-3">Карта Google, шрифти та бібліотеки завантажуються зі сторонніх сервісів, які можуть отримувати технічні дані, зокрема IP-адресу. Viber та Instagram мають власні правила конфіденційності.</p>
+ <p class="mt-3">Щоб видалити надіслані дані, зверніться за телефоном +38 (097) 704-84-75.</p>
+ <form method="dialog" class="mt-6"><button class="btn dark">Закрити</button></form>
+</dialog>
+
+<script>
+const items=[
+['door-closed','Шафи-купе та вбудовані шафи','Під вашу нішу','#D97736'],
+['cooking-pot','Кухні на замовлення','Ергономіка','#B5523B'],
+['shirt','Гардеробні кімнати','Порядок','#4F7A5E'],
+['sofa','Вітальні та передпокої','Затишок','#8A6D1F'],
+['lamp-desk','Дитячі та робочі зони','Для росту й праці','#2F6F86'],
+['store','Комерційні меблі для бізнесу','Офіси та магазини','#6D4AE0']];
+cards.innerHTML=items.map(([i,t,g,c])=>`<article class="card" style="--c:${c}"><div class="w-14 h-14 rounded-2xl grid place-items-center" style="background:${c}22;color:${c}"><i data-lucide="${i}"></i></div><h3 class="mt-5 text-xl font-extrabold">${t}</h3><span class="inline-block mt-4 rounded-full px-3 py-1 text-xs font-semibold" style="background:${c}18">${g}</span></article>`).join('');
+if(window.lucide)lucide.createIcons();
+
+const $=s=>document.querySelectorAll(s), story=document.getElementById('story');
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let target=0,cur=0,frame=0;
+function draw(){
+ cur+=(target-cur)*(calm?1:.1);
+ if(Math.abs(target-cur)<.001)cur=target;
+ const open=Math.min(cur/.8,1);
+ doorL.style.transform=`translateX(${-165*open}px)`;
+ doorR.style.transform=`translateX(${165*open}px)`;
+ doorL.style.opacity=doorR.style.opacity=1-.4*open;
+ led.style.opacity=open;
+ $('.dim').forEach(e=>{e.style.strokeDasharray=1;e.style.strokeDashoffset=1-open});
+ $('.tip').forEach(e=>e.style.opacity=Math.max(0,open*2-1));
+ $('.step').forEach((e,i)=>e.classList.toggle('on',cur>.05+i*.24));
+ frame=cur===target?0:requestAnimationFrame(draw);
+}
+function go(v){target=v;if(!frame)frame=requestAnimationFrame(draw)}
+function onScroll(){const r=story.getBoundingClientRect();go(Math.max(0,Math.min(1,-r.top/(r.height-innerHeight))))}
+addEventListener('scroll',onScroll,{passive:true});
+addEventListener('resize',onScroll);
+document.getElementById('open').onclick=()=>go(1);
+document.getElementById('close').onclick=()=>go(0);
+draw();onScroll();
+</script>
+</body>
+</html>
